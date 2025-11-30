@@ -1,0 +1,118 @@
+.funcionarios-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.funcionarios-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.funcionarios-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.funcionarios-btn-cadastrar {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.funcionarios-btn-cadastrar:hover {
+  background-color: #1d4ed8;
+}
+
+.funcionarios-table-container {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.funcionarios-table {
+  min-width: 100%;
+  border-collapse: collapse;
+}
+
+.funcionarios-table thead {
+  background-color: #f9fafb;
+}
+
+.funcionarios-table th {
+  padding: 0.75rem 1.5rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.funcionarios-table tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.funcionarios-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.funcionarios-table td {
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+}
+
+.funcionarios-table td:first-child {
+  font-weight: 500;
+  color: #111827;
+}
+
+.funcionarios-table td:not(:first-child) {
+  color: #6b7280;
+}
+
+.funcionarios-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: #e9d5ff;
+  color: #6b21a8;
+}
+
+.funcionarios-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.funcionarios-btn-editar {
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.funcionarios-btn-editar:hover {
+  color: #1e40af;
+}
+
+.funcionarios-btn-excluir {
+  color: #dc2626;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.funcionarios-btn-excluir:hover {
+  color: #991b1b;
+}

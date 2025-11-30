@@ -1,0 +1,126 @@
+.testes-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.testes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.testes-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.testes-btn-registrar {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.testes-btn-registrar:hover {
+  background-color: #1d4ed8;
+}
+
+.testes-table-container {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.testes-table {
+  min-width: 100%;
+  border-collapse: collapse;
+}
+
+.testes-table thead {
+  background-color: #f9fafb;
+}
+
+.testes-table th {
+  padding: 0.75rem 1.5rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.testes-table tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.testes-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.testes-table td {
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+}
+
+.testes-table td:first-child {
+  font-weight: 500;
+  color: #111827;
+}
+
+.testes-table td:not(:first-child) {
+  color: #6b7280;
+}
+
+.testes-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.testes-badge-aprovado {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.testes-badge-reprovado {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.testes-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.testes-btn-detalhes {
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.testes-btn-detalhes:hover {
+  color: #1e40af;
+}
+
+.testes-btn-excluir {
+  color: #dc2626;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.testes-btn-excluir:hover {
+  color: #991b1b;
+}

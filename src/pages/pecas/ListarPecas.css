@@ -1,0 +1,118 @@
+.pecas-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.pecas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.pecas-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.pecas-btn-cadastrar {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.pecas-btn-cadastrar:hover {
+  background-color: #1d4ed8;
+}
+
+.pecas-table-container {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.pecas-table {
+  min-width: 100%;
+  border-collapse: collapse;
+}
+
+.pecas-table thead {
+  background-color: #f9fafb;
+}
+
+.pecas-table th {
+  padding: 0.75rem 1.5rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pecas-table tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.pecas-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.pecas-table td {
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+}
+
+.pecas-table td:first-child {
+  font-weight: 500;
+  color: #111827;
+}
+
+.pecas-table td:not(:first-child) {
+  color: #6b7280;
+}
+
+.pecas-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.pecas-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.pecas-btn-editar {
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.pecas-btn-editar:hover {
+  color: #1e40af;
+}
+
+.pecas-btn-excluir {
+  color: #dc2626;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.pecas-btn-excluir:hover {
+  color: #991b1b;
+}
